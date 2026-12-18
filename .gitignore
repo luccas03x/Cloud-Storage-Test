@@ -1,0 +1,19 @@
+## .NET / Visual Studio
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.rsuser
+*.userprefs
+[Dd]ebug/
+[Rr]elease/
+TestResults/
+
+## Rider / VS Code
+.idea/
+.vscode/
+
+## Segredos (copie o arquivo .example e preencha localmente)
+**/appsettings.Development.json
+client_secret*.json
